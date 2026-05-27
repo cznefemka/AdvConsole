@@ -1,7 +1,9 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\AdvMath\AdvMath.csproj" />
+    <Reference Include="AdvMath">
+      <HintPath>libs\AdvMath.1.0.0.0.dll</HintPath>
+    </Reference>
   </ItemGroup>
 
   <PropertyGroup>
